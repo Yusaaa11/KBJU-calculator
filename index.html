@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор БЖУ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Калькулятор КБЖУ</h1>
+    <form id="bju-form">
+        <label for="weight">Вес (кг):
+        <input type="number" id="weight" name="weight" required><br><br></label>
+        <label for="height">Рост (см):
+        <input type="number" id="height" name="height" required><br><br></label>
+        <label for="age">Возраст (лет):
+        <input type="number" id="age" name="age" required><br><br></label>
+        <label for="sex">Пол:
+        <select id="sex" name="sex" required>
+            <option value="male">Мужской</option>
+            <option value="female">Женский</option>
+        </select><br><br></label>
+        <label for="activity">Уровень активности:
+        <select id="activity" name="activity" required>
+            <option value="1.2">Мало активности</option>
+            <option value="1.55">Тренировки</option>
+            <option value="1.8">Очень активный</option>
+        </select><br><br></label>
+        <label for="goal">Цель:
+        <select id="goal" name="goal" required>
+            <option value="lose">Похудеть</option>
+            <option value="maintain">Поддерживать</option>
+            <option value="gain">Набрать массу</option>
+        </select><br><br></label>
+        <button type="submit">Рассчитать</button>
+    </form>
+    
+    <div id="result">
+        <h3>Ваш КБЖУ:</h3>
+    </div>
+    <script src="script.js" defer></script>
+
+    <div class = "Contacts">
+        <h2>Контакты</h2>
+        <p>Я начинающий веб-разработчик, и я всегда открыт для новых проектов и сотрудничества. Если у вас есть идеи или предложения, не стесняйтесь связаться со мной!Расчитываю на вашу поддержку.</p>
+        <p>Telegram: <a href="https://t.me/mirassolnechny">https://t.me/mirassolnechny</a></p>
+        <p>Email: <a href="mailto:yussuf.berikuly@icloud.com">yussuf.berikuly@icloud.com</a></p>
+        <p>Phone: <a href="tel:+77781693943">+7 778 169 3943</a></p>
+    </div>
+</body>
+</html>
